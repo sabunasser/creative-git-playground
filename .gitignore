@@ -1,0 +1,10 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Large design source files / exports you don't want versioned here
+*.psd
+*.ai
+exports/
