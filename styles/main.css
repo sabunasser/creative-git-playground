@@ -40,7 +40,7 @@ nav a {
   display: inline-block;
   padding: var(--space-sm) var(--space-lg);
   background: var(--color-primary);
-  color: #fff;
+  color: red;
   border-radius: var(--radius);
   text-decoration: none;
 }
